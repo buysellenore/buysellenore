@@ -1,0 +1,16 @@
+[
+ {"id": "ism", "fw": "M", "name": "ISM (ASD)", "kind": "github-release", "repo": "AustralianCyberSecurityCentre/ism-oscal",
+  "url": "https://github.com/AustralianCyberSecurityCentre/ism-oscal/releases", "impact": "A new ISM release may change controls IRAP assesses. Re-map changed controls before fieldwork."},
+ {"id": "iso22301", "fw": "B", "name": "ISO 22301 revision (ISO/CD 22301)", "kind": "page", "url": "https://www.iso.org/standard/93606.html",
+  "pattern": "\\[(\\d{2}\\.\\d{2})\\]", "impact": "The revision moved to a new stage. Check the expected publication date and plan the transition."},
+ {"id": "iso27001", "fw": "I", "name": "ISO/IEC 27001", "kind": "page", "url": "https://www.iso.org/standard/27001",
+  "pattern": "\\[(\\d{2}\\.\\d{2})\\]|ISO/IEC 27001:20\\d\\d(?:/Amd \\d:20\\d\\d)?", "impact": "A revision, amendment or stage change for ISO/IEC 27001."},
+ {"id": "pci", "fw": "P", "name": "PCI SSC blog", "kind": "rss", "url": "https://blog.pcisecuritystandards.org/rss.xml",
+  "filter": "PCI DSS v\\d|Data Security Standard \\(PCI DSS\\) v\\d|request for comments|just published|retire", "impact": "A PCI DSS announcement. Check whether it's a new version, a draft or guidance."},
+ {"id": "aicpa", "fw": "S", "name": "AICPA news on SOC 2", "kind": "page", "url": "https://www.aicpa-cima.com/news",
+  "pattern": "[^\\n]{0,120}Trust Services Criteria[^\\n]{0,120}", "impact": "An AICPA announcement about SOC 2 or the Trust Services Criteria."},
+ {"id": "nistcsf", "fw": "C", "name": "NIST Cybersecurity Framework", "kind": "page", "url": "https://www.nist.gov/cyberframework",
+  "pattern": "CSF\\s?([2-9]\\.\\d)", "impact": "A new CSF version number appeared on NIST's CSF page."},
+ {"id": "ens", "fw": "E", "name": "ENS, Real Decreto 311/2022 (BOE)", "kind": "page", "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+  "pattern": "[ÚU]ltima (?:actualizaci[oó]n|modificaci[oó]n)[^0-9]{0,40}(\\d{1,2}(?:/\\d{2}/| de [a-z]+ de )\\d{4})", "impact": "The consolidated ENS text was modified. Check which measures changed."}
+]
