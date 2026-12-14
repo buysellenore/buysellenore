@@ -1,5 +1,38 @@
 {
- "checkedAt": null,
- "sources": {},
+ "checkedAt": "2026-12-14",
+ "sources": {
+  "ism": {
+   "fails": 0,
+   "checked": "2026-12-14",
+   "marker": "v2026.09.4: This version is based on the September 2026 Information security manual (ISM) and OSCAL version 1.1.2."
+  },
+  "iso22301": {
+   "fails": 1,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "iso27001": {
+   "fails": 1,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "pci": {
+   "fails": 0,
+   "checked": "2026-12-14",
+   "marker": "PCI SSC Maps PCI DSS v4.0.1 to EU Digital Operational Resilience Act (DORA) | Just Published: Security Considerations for AI Systems | Just Published: PCI Key Management and Operations (KMO)™ Standard v1.0 | Mapping PCI DSS v4.0.1 to the NIST Cybersecurity Framework 2.0 | Request for Comments: PCI Data Security Standard (PCI DSS) v4.0.1 | Request for Comments: PCI Secure Software Lifecycle Standard v2.0"
+  },
+  "aicpa": {
+   "fails": 1,
+   "error": "HTTP Error 404: Not Found"
+  },
+  "nistcsf": {
+   "fails": 0,
+   "checked": "2026-12-14",
+   "marker": "2.0"
+  },
+  "ens": {
+   "fails": 0,
+   "checked": "2026-12-14",
+   "marker": "06/11/2024"
+  }
+ },
  "alerts": []
 }
